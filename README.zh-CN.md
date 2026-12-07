@@ -1,14 +1,14 @@
 # audio-use-esp32
 
-ESP32-S3（已在 M5Stack StickS3 实机验证）免驱 USB-C UAC 2.0 + HID Telephony 耳麦固件，独立拆分自 [`audio-use/audio-use`](https://github.com/audio-use/audio-use)（基线提交 `300e9be`）。
+ESP32-S3（已在 M5Stack StickS3 实机验证）免驱 USB-C UAC 2.0 + HID Telephony 独立耳麦固件。
 
 [English README](README.md) · [刷机、配网与验证指南](docs/SETUP-USB-ENDPOINT.md) · [通信协议](docs/PROTOCOL.md)
 
 ## 定位
 
-本仓库仅包含独立的 ESP-IDF v5.4 硬件固件，可将 ESP32-S3 模拟为免驱 USB-C 耳麦（`AudioUse Headset`，同步 UAC 2.0 16 kHz / 48 kHz + HID Telephony），通过局域网 Wi-Fi（TCP `:8765/ws/device` 控制通道 + UDP `:8766` 20 ms PCM16 音频通道）对接 [`audio-use`](https://github.com/audio-use/audio-use) 网关。
+本仓库仅包含独立的 ESP-IDF v5.4 硬件固件，可将 ESP32-S3 模拟为免驱 USB-C 耳麦（`AudioUse Headset`，同步 UAC 2.0 16 kHz / 48 kHz + HID Telephony），通过局域网 Wi-Fi（TCP `:8765/ws/device` 控制通道 + UDP `:8766` 20 ms PCM16 音频通道）对接本地语音网关。
 
-桌面原生抓音、虚拟麦克风驱动与 Agent 控制面仍在主库 [`audio-use/audio-use`](https://github.com/audio-use/audio-use) 维护。
+离线自测固件变体（`tone440`、`loopback`、`loopback48k`）无需网关即可独立运行验证。
 
 ## CI 固件变体
 

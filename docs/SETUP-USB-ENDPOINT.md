@@ -1,10 +1,10 @@
 # USB / Mobile Endpoint 安装与验证指南
 
-ESP32-S3 / M5Stack StickS3 是 Audio Use Runtime 的可选 USB Audio Class 耳麦端点，主要用于 iOS 兼容。macOS / Windows 默认先用[原生桌面端点](QUICKSTART-DESKTOP-AGENT.md)；无需为桌面原生路线刷机。当前产品定位见 [v0.5 架构](ARCHITECTURE-v0.5.md)。
+ESP32-S3 / M5Stack StickS3 可作为免驱 USB Audio Class 耳麦端点，主要用于 iOS 兼容。
 
 ## 1. 网关与主机准备
 
-先按 [macOS](SETUP-MACOS.md)、[Windows](SETUP-WINDOWS.md) 或 [Linux 网关说明](PROJECT-STATUS.md#linux-and-modular-installations)安装网关；从仓库根目录激活环境并运行 `audio-use gateway`。打开 <http://127.0.0.1:8765> 配置/测试至少一家引擎。USB 主机与网关可为不同设备；iPhone 路径仍需要网关主机，板子不会独立运行语音模型。
+在局域网主机运行兼容的网关（TCP `8765` WebSocket 控制 + UDP `8766` 20 ms PCM16 音频）。USB 主机与网关可为不同设备；iPhone 路径仍需要网关主机，板子不会独立运行语音模型。
 
 使用数据 USB-C 线。板子连接 `ws://GATEWAY_LAN_IP:8765/ws/device`，音频使用 UDP 8766。不要填 `127.0.0.1`。Mac 可用 `ipconfig getifaddr en0` 查询地址（实际网卡可能不同）；Windows 使用 `ipconfig`。
 
@@ -117,7 +117,7 @@ python analyze_call.py
 # 或指定日志文件：python analyze_call.py logs/<call-file>.jsonl
 ```
 
-`/api/metrics` 提供当前指标；分析器汇总断连、`tx_fail`、节拍队列和 WAV 峰值/削波。`tx_fail=0` 不等于证明 UDP 零丢包。实现与完整验收矩阵见 [PROTOCOL.md](PROTOCOL.md)；零硬件 Mac 虚拟声卡接法见 [DESKTOP-WECHAT.md](DESKTOP-WECHAT.md)。
+`/api/metrics` 提供当前指标；分析器汇总断连、`tx_fail`、节拍队列和 WAV 峰值/削波。`tx_fail=0` 不等于证明 UDP 零丢包。实现与完整验收矩阵见 [PROTOCOL.md](PROTOCOL.md)。
 
 ## 8. 可选：本地 ESP-IDF 构建
 
@@ -203,9 +203,9 @@ idf.py -p COM5 flash
 
 ## 11. 移动平台验证边界
 
-- **iOS USB-C**：上述已测试 iPhone 蜂窝/微信路径与 165 秒记录继续有效，不能扩展为全部机型、App 或网络保证。[91 秒演示与封面](../README.zh-CN.md#移动兼容)继续保留。
+- **iOS USB-C**：上述已测试 iPhone 蜂窝/微信路径与 165 秒记录继续有效，不能扩展为全部机型、App 或网络保证。
 - **Android USB-C**：通用 UAC 固件已实现，但设备/ROM、OTG 供电、微信等 App 路由尚待真机验证；无原生 Android 抓音后端。
 - **Lightning iPhone / Linux USB 主机**：物理通话路由仍待验证。
 - **HID**：发送成功不证明接听/挂断成功；停止 AI 会话不等于挂断远端通话。
 
-完整分级见[项目状态](PROJECT-STATUS.md)，硬件帧格式见[协议](PROTOCOL.md)，音频参数见[调优](TUNING.md)。
+硬件帧格式与协议详见 [PROTOCOL.md](PROTOCOL.md)。

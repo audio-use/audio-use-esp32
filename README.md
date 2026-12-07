@@ -1,14 +1,14 @@
 # audio-use-esp32
 
-Driverless USB-C UAC 2.0 + HID Telephony headset firmware for ESP32-S3 (tested on M5Stack StickS3), split out from [`audio-use/audio-use`](https://github.com/audio-use/audio-use) (baseline commit `300e9be`).
+Driverless USB-C UAC 2.0 + HID Telephony headset firmware for ESP32-S3 (tested on M5Stack StickS3).
 
 [中文说明](README.zh-CN.md) · [USB Endpoint Setup & Flashing Guide](docs/SETUP-USB-ENDPOINT.md) · [Wire Protocol](docs/PROTOCOL.md)
 
 ## Overview
 
-This repository contains the standalone ESP-IDF v5.4 firmware that turns an ESP32-S3 board into a driverless USB-C headset (`AudioUse Headset`, UAC 2.0 Synchronous 16 kHz / 48 kHz + HID Telephony) bridging iOS / Android / desktop USB call audio to an [`audio-use`](https://github.com/audio-use/audio-use) gateway over Wi-Fi (WebSocket control on `:8765/ws/device` + UDP 20 ms PCM16 audio on `:8766`).
+This repository contains the standalone ESP-IDF v5.4 firmware that turns an ESP32-S3 board into a driverless USB-C headset (`AudioUse Headset`, UAC 2.0 Synchronous 16 kHz / 48 kHz + HID Telephony) bridging iOS / Android / desktop USB call audio to a local LAN gateway over Wi-Fi (WebSocket control on `:8765/ws/device` + UDP 20 ms PCM16 audio on `:8766`).
 
-Desktop-native capture and the Agent Control Plane live in [`audio-use/audio-use`](https://github.com/audio-use/audio-use).
+Offline self-test variants (`tone440`, `loopback`, `loopback48k`) run standalone with no gateway required.
 
 ## Firmware Variants (Built via GitHub Actions)
 
