@@ -10,22 +10,6 @@ ESP32-S3（已在 M5Stack StickS3 实机验证）免驱 USB-C UAC 2.0 + HID Tele
 
 离线自测固件变体（`tone440`、`loopback`、`loopback48k`）无需网关即可独立运行验证。
 
-## 实机演示：iPhone 微信语音通话（91 秒）
-
-<div align="center">
-
-<a href="https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo.mp4">
-  <img src="docs/assets/demo-iphone-wechat-cover.jpg" width="320" alt="M5Stack StickS3 USB-C UAC 2.0 实机 iPhone 微信语音通话演示">
-</a>
-
-<br>
-
-**▶ [观看完整演示（720p · 91 秒 · 有声）](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo.mp4)** · [精简版（8.3 MB）](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo-web.mp4)
-
-<sub>未剪辑真机微信语音通话：原装 USB-C iPhone + M5Stack StickS3（<code>bridge48k</code>）+ 局域网语音网关。全双工实时对话与随时打断，头像和昵称已打码。</sub>
-
-</div>
-
 ## CI 固件变体
 
 | 变体 | USB 采样率 | 用途 |
@@ -44,3 +28,13 @@ idf.py build
 ```
 
 CI 预编译固件下载、首次合并刷写（`0x0`）、保留配网升级（`0x10000`）及 SoftAP 网页配网（`AudioUse-Setup` → `http://192.168.4.1`）请查阅 [docs/SETUP-USB-ENDPOINT.md](docs/SETUP-USB-ENDPOINT.md)。
+
+## 实机演示：iPhone 微信语音通话（91 秒）
+
+<a href="https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo.mp4">
+  <img src="docs/assets/demo-iphone-wechat-cover.jpg" width="180" alt="M5Stack StickS3 USB-C UAC 2.0 实机 iPhone 微信语音通话演示">
+</a>
+
+▶ [观看完整演示（720p · 91 秒 · 有声）](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo.mp4) · [精简版（8.3 MB）](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo-web.mp4)
+
+<sub>未剪辑真机微信语音通话：原装 USB-C iPhone + M5Stack StickS3（<code>bridge48k</code>）+ 局域网语音网关。全双工实时对话与随时打断，头像和昵称已打码。</sub>
