@@ -10,6 +10,22 @@ This repository contains the standalone ESP-IDF v5.4 firmware that turns an ESP3
 
 Offline self-test variants (`tone440`, `loopback`, `loopback48k`) run standalone with no gateway required.
 
+## Demo: Real iPhone WeChat Call (91s)
+
+<div align="center">
+
+<a href="https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo.mp4">
+  <img src="docs/assets/demo-iphone-wechat-cover.jpg" width="320" alt="Real iPhone WeChat voice call via M5Stack StickS3 USB-C UAC 2.0">
+</a>
+
+<br>
+
+**▶ [Watch Full Demo (720p · 91s · with audio)](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo.mp4)** · [Compact Version (8.3 MB)](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo-web.mp4)
+
+<sub>Unedited real-world WeChat voice call on a stock USB-C iPhone + M5Stack StickS3 (<code>bridge48k</code>) + LAN voice gateway. Real-time full-duplex speech &amp; instant barge-in; avatars/names masked.</sub>
+
+</div>
+
 ## Firmware Variants (Built via GitHub Actions)
 
 | Variant | USB Rate | Purpose |
