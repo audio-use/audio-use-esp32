@@ -38,3 +38,12 @@ For prebuilt CI artifacts, flashing (`0x0` merged image / `0x10000` app-only upg
 ▶ [Watch Full Demo (720p · 91s · with audio)](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo.mp4) · [Compact Version (8.3 MB)](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo-web.mp4)
 
 <sub>Unedited real-world WeChat voice call on a stock USB-C iPhone + M5Stack StickS3 (<code>bridge48k</code>) + LAN voice gateway. Real-time full-duplex speech &amp; instant barge-in; avatars/names masked.</sub>
+
+---
+
+## License & Commercial Use
+
+This project is licensed under **[GNU AGPL-3.0-or-later](LICENSE)**, with **commercial licensing available separately**:
+
+- **Open Source (`AGPL-3.0-or-later`)**: Free for personal study, local private modification, and AGPL-3.0-compatible open-source projects. Distributing modified firmware or operating a modified version over a network for users (AGPL Section 13) triggers corresponding source-code obligations under AGPL-3.0. Merely communicating with other applications over standard USB UAC/HID or the documented LAN wire protocol does not by itself make them AGPL derivative works.
+- **Commercial Licensing**: If you wish to incorporate this firmware/code into closed-source hardware, proprietary firmware, or commercial products without AGPL-3.0 obligations, please contact the author (`@chenshaorong0118`) for a separate commercial license.

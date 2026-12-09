@@ -38,3 +38,12 @@ CI 预编译固件下载、首次合并刷写（`0x0`）、保留配网升级（
 ▶ [观看完整演示（720p · 91 秒 · 有声）](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo.mp4) · [精简版（8.3 MB）](https://github.com/audio-use/audio-use-esp32/releases/download/v1.0.0/audio-use-iphone-wechat-demo-web.mp4)
 
 <sub>未剪辑真机微信语音通话：原装 USB-C iPhone + M5Stack StickS3（<code>bridge48k</code>）+ 局域网语音网关。全双工实时对话与随时打断，头像和昵称已打码。</sub>
+
+---
+
+## 开源协议与商业授权
+
+本项目基于 **[GNU AGPL-3.0-or-later](LICENSE)** 开源，并**单独提供商业授权**：
+
+- **开源使用（`AGPL-3.0-or-later`）**：个人学习、私下修改自用以及兼容 AGPL-3.0 的开源项目可免费使用。若向他人分发修改后的固件，或依据 AGPL 第 13 条通过网络向用户提供修改版服务，须遵守相应的完整源码提供义务。仅通过标准 USB UAC/HID 或公开的局域网协议与其他应用交互不会自动使外部程序成为 AGPL 衍生作品。
+- **商业授权**：如需将本代码或固件集成至**闭源固件、商业硬件产品或专有 SDK/服务**中而不受 AGPL-3.0 开源义务约束，请联系作者（`@chenshaorong0118`）另行获取商业授权。
